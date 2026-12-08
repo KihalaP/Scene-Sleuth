@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "../dist/types/tests",
+    "tsBuildInfoFile": "../dist/types/tests/tsconfig.tsbuildinfo",
+    "types": ["node"],
+    "exactOptionalPropertyTypes": false,
+    "noEmit": false,
+    "rootDir": "..",
+    "module": "ESNext",
+    "target": "ES2022"
+  },
+  "include": ["../tests/**/*", "../tools/local-preview.ts", "../vitest.config.ts", "../src/server/**/*", "../src/shared/**/*", "../src/client/playback/**/*", "../src/client/hooks/useFitLayout.ts"],
+  "exclude": []
+}
